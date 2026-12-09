@@ -12,9 +12,9 @@ wheels = [
 ]
 
 [[package]]
-name = "atomforge"
-version = "0.1.0a1"
-source = { git = "https://github.com/atomfg/atomforge?rev=214af66c1729b4f5fe3e0b9a4f060459243fa38c#214af66c1729b4f5fe3e0b9a4f060459243fa38c" }
+name = "atomfg"
+version = "0.2.0"
+source = { git = "https://github.com/atomfg/atomforge?rev=3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9#3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9" }
 dependencies = [
     { name = "atomforge-builtins" },
     { name = "atomforge-core" },
@@ -28,16 +28,16 @@ dependencies = [
 
 [[package]]
 name = "atomforge-builtins"
-version = "0.1.0a1"
-source = { git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-builtins&rev=214af66c1729b4f5fe3e0b9a4f060459243fa38c#214af66c1729b4f5fe3e0b9a4f060459243fa38c" }
+version = "0.2.0"
+source = { git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-builtins&rev=3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9#3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9" }
 dependencies = [
     { name = "atomforge-core" },
 ]
 
 [[package]]
 name = "atomforge-core"
-version = "0.1.0a1"
-source = { git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-core&rev=214af66c1729b4f5fe3e0b9a4f060459243fa38c#214af66c1729b4f5fe3e0b9a4f060459243fa38c" }
+version = "0.2.0"
+source = { git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-core&rev=3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9#3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9" }
 dependencies = [
     { name = "packaging" },
     { name = "pydantic" },
@@ -45,8 +45,8 @@ dependencies = [
 
 [[package]]
 name = "atomforge-runtime"
-version = "0.1.0a1"
-source = { git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-runtime&rev=214af66c1729b4f5fe3e0b9a4f060459243fa38c#214af66c1729b4f5fe3e0b9a4f060459243fa38c" }
+version = "0.2.0"
+source = { git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-runtime&rev=3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9#3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9" }
 dependencies = [
     { name = "atomforge-core" },
     { name = "pydantic" },
@@ -67,18 +67,18 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "atomforge-core", git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-core&rev=214af66c1729b4f5fe3e0b9a4f060459243fa38c" }]
+requires-dist = [{ name = "atomforge-core", git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-core&rev=3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9" }]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "atomforge-testing", extras = ["runtime", "regression"], git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-testing&rev=214af66c1729b4f5fe3e0b9a4f060459243fa38c" },
+    { name = "atomforge-testing", extras = ["runtime", "regression"], git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-testing&rev=3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9" },
     { name = "pytest", specifier = ">=9.0.3" },
 ]
 
 [[package]]
 name = "atomforge-testing"
-version = "0.1.0a1"
-source = { git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-testing&rev=214af66c1729b4f5fe3e0b9a4f060459243fa38c#214af66c1729b4f5fe3e0b9a4f060459243fa38c" }
+version = "0.2.0"
+source = { git = "https://github.com/atomfg/atomforge?subdirectory=packages%2Fatomforge-testing&rev=3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9#3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9" }
 dependencies = [
     { name = "atomforge-core" },
     { name = "atomforge-runtime" },
@@ -91,7 +91,7 @@ regression = [
     { name = "pytest-regressions" },
 ]
 runtime = [
-    { name = "atomforge" },
+    { name = "atomfg" },
 ]
 
 [[package]]

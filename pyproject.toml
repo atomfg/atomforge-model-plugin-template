@@ -10,7 +10,7 @@ license-files = ["LICENSE"]
 # listed here. They belong in the environment factory (environment.py) and are
 # installed only in the isolated worker environment.
 dependencies = [
-    "atomforge-core>=0.1.0a1",
+    "atomforge-core>=0.2,<0.3",
 ]
 
 # One entry point per model. The target must be a ModelManifest.
@@ -19,7 +19,7 @@ torch_lj = "atomforge_template.manifest:torch_lj_manifest"
 
 [dependency-groups]
 dev = [
-    "atomforge-testing[runtime,regression]>=0.1.0a1",
+    "atomforge-testing[runtime,regression]>=0.2,<0.3",
     "pytest>=9.0.3",
 ]
 
@@ -34,11 +34,11 @@ testpaths = ["tests"]
 filterwarnings = ["error::DeprecationWarning"]
 
 # Where atomforge comes from.
-# Pinned to atomforge commit 214af66c1729, which this template was exported
+# Pinned to atomforge commit 3a2ddbb68c61, which this template was exported
 # from. Move all of them together to a newer commit to update atomforge.
 [tool.uv.sources]
-atomforge = { git = "https://github.com/atomfg/atomforge", rev = "214af66c1729b4f5fe3e0b9a4f060459243fa38c" }
-atomforge_core = { git = "https://github.com/atomfg/atomforge", rev = "214af66c1729b4f5fe3e0b9a4f060459243fa38c", subdirectory = "packages/atomforge-core" }
-atomforge_runtime = { git = "https://github.com/atomfg/atomforge", rev = "214af66c1729b4f5fe3e0b9a4f060459243fa38c", subdirectory = "packages/atomforge-runtime" }
-atomforge_builtins = { git = "https://github.com/atomfg/atomforge", rev = "214af66c1729b4f5fe3e0b9a4f060459243fa38c", subdirectory = "packages/atomforge-builtins" }
-atomforge_testing = { git = "https://github.com/atomfg/atomforge", rev = "214af66c1729b4f5fe3e0b9a4f060459243fa38c", subdirectory = "packages/atomforge-testing" }
+atomfg = { git = "https://github.com/atomfg/atomforge", rev = "3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9" }
+atomforge_core = { git = "https://github.com/atomfg/atomforge", rev = "3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9", subdirectory = "packages/atomforge-core" }
+atomforge_runtime = { git = "https://github.com/atomfg/atomforge", rev = "3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9", subdirectory = "packages/atomforge-runtime" }
+atomforge_builtins = { git = "https://github.com/atomfg/atomforge", rev = "3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9", subdirectory = "packages/atomforge-builtins" }
+atomforge_testing = { git = "https://github.com/atomfg/atomforge", rev = "3a2ddbb68c612f0ddebf4cd1add0730826ca2fa9", subdirectory = "packages/atomforge-testing" }
